@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,array}
+\usepackage{iftex}
+\ifpdftex\usepackage[T1]{fontenc}\usepackage{lmodern}\input{glyphtounicode}\pdfgentounicode=1\else\usepackage{unicode-math}\fi
+\usepackage{natbib}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\graphicspath{{figures/}}
+% Every number of the text is a macro written by code/ic_note_tables.py.
+\input{generated/numbers}
+\newcommand{\code}[1]{\texttt{#1}}
+% \input is not expandable inside a tabular; the primitive is.
+\newcommand{\tabinput}[1]{\csname @@input\endcsname #1 }
+\title{Inequality Cycles}
+\author{Patrick Toche\thanks{Department of Economics, California State University, Fullerton. Email: \href{mailto:contact@patricktoche.com}{contact@patricktoche.com}. Code: \url{https://github.com/Toche-Research/InequalityCycles}.}}
+\date{Draft, 10 December 2026}
+\newcommand{\DepthSdWord}{two}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent An inequality recession is a period in which the real income at a given quantile of the income distribution falls. This note proposes simple rules to identify U.S. inequality recessions from quarterly median real pre-tax national income per adult between \SpanFirst{} and \Qlast. Under the two-quarter rule, a recession starts with two consecutive quarters of decline and ends with two consecutive quarters of growth; this rule identifies \NIcdcOne{} inequality recessions. Over the same period, the NBER Business Cycle Dating Committee dated \NNberSince{} recessions of aggregate activity. Under the depth rule, a single quarter of decline is also a recession when the fall exceeds two standard deviations of the quarterly changes; this rule adds the recession of 2020, when the median income fell by \MedFallQTwo{} per cent in one quarter. Under the double-dip rule, a single quarter of growth ends a recession when income is back to at least the level of three quarters earlier; this rule changes the end of \NDiffDef{} recessions. Inequality recessions are more frequent than NBER recessions: \NIcdcNoNberOne{} of the \NIcdcOne{} inequality recessions overlap no NBER recession, and the NBER recession of 2020 is an inequality recession only under the depth rule.
+
+\medskip\noindent\textbf{Keywords:} business cycles, recession dating, income distribution, distributional national accounts.\quad\textbf{JEL:} D31, E32.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+In everyday language, a recession is a time when people become poorer. The usual dating of recessions measures the economy as a whole. An inequality recession is a period in which the real income at a given quantile of the income distribution falls. This note takes the median, the income of the adult in the middle of the distribution. Aggregate output and the median income need not move together, because the median income also depends on how aggregate income is shared.
+
+The note follows the median real pre-tax national income per adult in the monthly distributional national accounts of Realtime Inequality \citep{BMSZ:2026}, from \RTIfirst{} to \RTIlast, averaged by quarter. Recessions are dated with the two-quarter rule, a duration-based rule: a recession starts with two consecutive quarters of decline and ends with two consecutive quarters of growth. A second rule, the depth rule, is amplitude-based: a single quarter of decline is also a recession when the fall exceeds two standard deviations of the quarterly changes. A third rule, the double-dip rule, ends a recession after a single quarter of growth when income is back to at least the level of three quarters earlier. The three rules date every series of the note (Section~\ref{sec:data}).
+
+The median can be replaced by another point of the distribution. Appendix~\ref{app:p10} dates the recessions of the 10th percentile of pre-tax income per adult, the income below which 10 per cent of adults fall. The deepest, \TenDeepOne, reduces the 10th percentile by \TenDeepOneFall{} per cent.
+
+The Business Cycle Dating Committee of the National Bureau of Economic Research (NBER) dates the peaks and troughs of aggregate activity by judgment. The committee looks at a range of monthly measures of economic activity, treats depth, diffusion and duration as the criteria of a recession, and follows no fixed rule \citep{NBER:2026}. A fixed rule gives a chronology that anyone can reproduce and update as new data arrive, and two members of the committee have proposed to make the dating of recessions more mechanical \citep{RR:2020}. The committee dated \NNberSince{} recessions since 1976, against \NIcdcOne{} inequality recessions under the two-quarter rule. Of the \NIcdcOne{} inequality recessions, \NIcdcNoNberOne{} overlap no NBER recession (Section~\ref{sec:icdc}). Of the \NNberSince{} NBER recessions, \NNberOverlapOne{} overlap an inequality recession under the two-quarter rule. The exception is the NBER recession of \NberMissedOne, when the median income fell in one quarter only; under the depth rule, that quarter is an inequality recession.
+
+Population growth raises aggregate output even when output per person falls. Recessions of real GDP per capita, dated by the same rules, therefore follow the income of the average person more closely than recessions of real GDP, although they still describe the mean rather than the median (Section~\ref{sec:percapita}). In Australia, the Melbourne Institute dates the peaks and troughs of GDP and of GDP per capita with an established algorithm, and reports that the most recent recession of GDP per capita ended in the March quarter of 2025 \citep{MI:2026}.
+
+Taxes and government transfers change how a recession is shared. The median post-tax income gives \NPostOne{} recessions under the two-quarter rule, of which \NPostNoPreOne{} overlap no recession of the median pre-tax income (Section~\ref{sec:posttax}).
+
+Section~\ref{sec:data} sets out the three dating rules and Section~\ref{sec:results} the results. Section~\ref{sec:remarks} compares the timing of the inequality recessions and of the NBER recessions. Appendix~\ref{app:p10} describes the data and dates the recessions of the 10th percentile, and Appendix~\ref{app:timing} reports the correlations of the two chronologies at leads and lags.
+
+\section{Dating rules}\label{sec:data}
+The series dated are the median real pre-tax income and the median real post-tax income per adult of Realtime Inequality \citep{BMSZ:2026}, real GDP and real GDP per capita. Every series is quarterly, and the quarterly value of an income series is the mean of the three monthly values. Appendix~\ref{app:p10} describes the data.
+
+A quarter of decline is a quarter in which the value of a series is below the value of the quarter before; any other quarter is a quarter of growth. Quarterly changes are changes from the quarter before, in per cent, not at an annual rate.
+
+\textit{The two-quarter rule.} A recession starts with two or more consecutive quarters of decline. The recession ends when the series grows for two consecutive quarters, whether or not the series has regained the level of the peak. A single quarter of growth between quarters of decline is part of the recession. The two-quarter rule is an example of a duration-based rule. Arthur Okun recalled coining the rule of thumb in the early 1960s \citep{Cowan:1978}, and \citet{Shiskin:1974} listed two quarters of decline as a guideline for duration, beside a guideline for depth. The rule used here adds a symmetric condition for the end of a recession, as in \citet{HP:2002}.
+
+\textit{The depth rule.} A recession under the depth rule is either a recession under the two-quarter rule, or a single quarter of decline outside the recessions of the two-quarter rule in which the series falls by more than \DepthSdWord{} standard deviations of the quarterly changes of the series. The standard deviation is computed over the whole sample of the series. The limit therefore changes as new data arrive, and a recession of one quarter can cease to be a recession under the depth rule. A recession of the second kind lasts one quarter. The depth rule is an example of an amplitude-based rule. The name follows the vocabulary of the NBER, for which depth is a criterion of a recession beside duration and diffusion.
+
+\textit{The double-dip rule.} As the two-quarter rule, except that a single quarter of growth between quarters of decline ends the recession when the growth brings the series back to the level before the two quarters that precede the growth (the value of the quarter of growth is at least the value three quarters earlier). The quarters of decline that follow then start a new recession only if there are two or more in a row. The double-dip rule is also amplitude-based: the test is on the level that the quarter of growth reaches. When two or more quarters of decline follow such a quarter of growth, the double-dip rule dates two recessions, a double dip, where the two-quarter rule dates one long recession.
+
+For example, take a series that falls for two quarters, rises for one, falls for one and then rises for two. Under the two-quarter rule, the series has one recession of four quarters. Under the double-dip rule, the series has the same recession when the quarter of growth leaves the series below the level before the first two quarters of decline, and a recession of two quarters otherwise.
+
+The peak is the quarter before the first quarter of decline, and the trough is the last quarter of decline before the end of the recession. A recession covers the quarters from the quarter after the peak to the trough. The fall is the change from the peak to the lowest quarter of the recession, in per cent. If no qualifier is given, an inequality recession is a recession of the median real pre-tax income per adult, and the reference rule is the two-quarter rule. A post-tax inequality recession is a recession of the median real post-tax income per adult. Two recessions overlap when they share at least one quarter.
+
+\section{Results}\label{sec:results}
+\subsection{Inequality recessions and NBER recessions}\label{sec:icdc}
+Table~\ref{tab:icdc} lists the inequality recessions from \SpanFirst{} to \Qlast: \NIcdcOne{} under the two-quarter rule and \NIcdcDepth{} under the depth rule. Panel~(a) of Figure~\ref{fig:dating} shows the median real pre-tax income per adult with the inequality recessions, and panel~(d) shows real GDP with the NBER recessions. Under the two-quarter rule, the deepest inequality recessions are \DeepOne{} (a fall of \DeepOneFall{} per cent), \DeepTwo{} (\DeepTwoFall{} per cent) and \DeepThree{} (\DeepThreeFall{} per cent). The recession of \DepthExtraMed, which the depth rule adds, has a fall of \MedFallQTwo{} per cent. The longest, \LongestIcdc{} (\LongestIcdcQ{} quarters), spans the two NBER recessions of 1980 and of 1981 to 1982. Of the \NIcdcOne{} inequality recessions, \NIcdcShallowOne{} reduce the median income by less than 1 per cent. The two-quarter rule and the double-dip rule give the same peaks, and differ in the end of \NDiffDef{} recessions: \DiffDefOne{} under the two-quarter rule become \DiffDefDip{} under the double-dip rule.
+
+After the peak of \RegainLongPeak, the median took \RegainLong{} quarters to return to the level of the peak.
+
+Of the \NNberSince{} NBER recessions since 1976, \NNberOverlapOne{} overlap an inequality recession under the two-quarter rule and under the double-dip rule. The NBER recession of \NberMissedOne{} does not. The median pre-tax income per adult fell by \MedFallQTwo{} per cent in 2020Q2 and rose by \MedChangeQThree{} per cent in 2020Q3, so the two-quarter rule dates no inequality recession that overlaps the NBER recession of 2020. The next recession under the two-quarter rule starts in 2021Q1, after the peak of 2020Q4. Of the \NIcdcOne{} inequality recessions, \NIcdcNoNberOne{} overlap no NBER recession.
+
+The depth rule adds one inequality recession, \DepthExtraMed. The standard deviation of the quarterly changes of the median pre-tax income is \DepthSdMed{} per cent, so a single quarter of decline is a recession when the fall exceeds \DepthLimitMed{} per cent. The median falls by more than \DepthLimitMed{} per cent in \NDeepQuartersMed{} quarters: \DeepQuartersMed. The quarters before 2020 belong to recessions of the two-quarter rule. Under the depth rule, each of the \NNberSince{} NBER recessions since 1976 overlaps an inequality recession. The recession of \DepthExtraMed{} is followed, after two quarters of growth, by the recession of 2020Q4--2021Q3. Without the four quarters of 2020, the standard deviation is \DepthSdMedNoTwenty{} per cent, and the depth rule adds the same recession.
+
+Of the \NQSpan{} quarters from \SpanFirst{} to \Qlast, \NQIcdcOne{} belong to an inequality recession under the two-quarter rule, \NQIcdcDepth{} under the depth rule and \NQIcdcDip{} under the double-dip rule, against \NQNber{} for the NBER recessions.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Inequality recessions under the depth rule: recessions of the median real pre-tax income per adult, \SpanFirst{} to \Qlast}\label{tab:icdc}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{llcrccll}
+\toprule
+\multicolumn{5}{c}{Depth rule} & Two-quarter & Double-dip & \\
+\cmidrule(lr){1-5}
+Peak & Trough & Quarters & Fall, per cent & Regain & rule & rule & NBER recessions\\
+\midrule
+\tabinput{generated/tab_icdc}
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{minipage}{0.92\textwidth}\footnotesize
+Quarters: from the quarter after the peak to the trough. Fall: from the peak to the lowest quarter. Regain: quarters from the peak until the median is again at or above the level of the peak; a dash when the median has not regained the peak by \Qlast. NBER recessions: the NBER recessions that overlap the recession. Two-quarter rule: ``yes'' when the recession is also a recession under the two-quarter rule. Double-dip rule: ``same'' when the recession under the double-dip rule has the same peak and trough, the dates of the recession under the double-dip rule when the trough differs, and ``no'' when the double-dip rule dates no recession.
+\end{minipage}
+\end{table}
+
+
+\subsection{Real GDP, real GDP per capita and the NBER}\label{sec:percapita}
+Panel~(c) of Figure~\ref{fig:dating} shows real GDP per capita with the recessions dated by the three rules. Table~\ref{tab:nber} compares the NBER recessions since 1947 with the recessions of real GDP and of real GDP per capita dated by the three rules. Applied to real GDP from \GDPfirst{} to \GDPlast, the three rules give the same \NGdpOne{} recessions, against \NNberAll{} NBER recessions. Of the \NNberAll{} NBER recessions, \NGdpOverlapOne{} overlap a recession of real GDP. The three rules miss the NBER recessions of \GdpMissedOne. In each of the two, from the NBER peak to the NBER trough, real GDP never declines in two consecutive quarters. The three rules add the recession of \GdpExtraOne, which the NBER does not date. In 2022, real GDP declined in the first quarter (\GdpTwentyTwoQOne{} per cent) and grew in the second (\GdpTwentyTwoQTwo{} per cent), so no rule dates a recession of real GDP in 2022.
+
+Real GDP per capita gives \NGpcOne{} recessions under the two-quarter rule and under the depth rule, and \NGpcDip{} under the double-dip rule. No single quarter of decline of real GDP or of real GDP per capita outside the recessions of the two-quarter rule exceeds two standard deviations (\DepthLimitGdp{} and \DepthLimitGpc{} per cent). Of the \NNberAll{} NBER recessions, \NGpcOverlapOne{} overlap a recession of real GDP per capita under each rule. The exception is the NBER recession of \GpcMissedOne. The two-quarter rule adds \NGpcExtraOne{} recessions of real GDP per capita that the NBER does not date: \GpcExtraOne. The double-dip rule adds \NGpcExtraDip: \GpcExtraDip. Real GDP per capita declined in the first two quarters of 2022 (\GpcTwentyTwoQOne{} and \GpcTwentyTwoQTwo{} per cent). From 1976, the two-quarter rule gives \NGdpSinceOne{} recessions of real GDP and \NGpcSinceOne{} recessions of real GDP per capita, against \NNberSince{} NBER recessions and \NIcdcOne{} inequality recessions.
+
+\begin{table}[t]
+\centering\small
+\caption{NBER recessions since 1947 and the overlapping recessions dated by the three rules}\label{tab:nber}
+\begin{tabular}{lllll}
+\toprule
+ & Real GDP & \multicolumn{2}{c}{Real GDP per capita} & Median pre-tax income\\
+\cmidrule(lr){3-4}
+NBER recession & All rules & Two-quarter, depth & Double-dip & Two-quarter, double-dip\\
+\midrule
+\tabinput{generated/tab_nber}
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{minipage}{0.92\textwidth}\footnotesize
+Each recession runs from the peak to the trough. ``none'': no recession of the series overlaps the NBER recession. The median pre-tax income per adult starts in 1976. Under the depth rule, the NBER recession of \NberMissedOne{} overlaps the inequality recession of \DepthExtraMed.
+\end{minipage}
+\end{table}
+
+\begin{figure}[p]
+\centering
+\includegraphics{fig_dating}
+\caption{Panel (a): median real pre-tax income per adult, with the inequality recessions under the three rules. Panel (b): median real post-tax income per adult, with the post-tax inequality recessions. Panel (c): real GDP per capita, with the recessions of real GDP per capita dated by the same rules. Panel (d): real GDP, with the NBER recessions. In panels (a) to (c), each rule has a band of the panel: the recessions of the two-quarter rule in the top third, of the depth rule in the middle third and of the double-dip rule in the bottom third. 1976 to \Qlast.}\label{fig:dating}
+\end{figure}
+
+\subsection{Pre-tax and post-tax income}\label{sec:posttax}
+Panels~(a) and~(b) of Figure~\ref{fig:dating} show the median real pre-tax and post-tax income per adult, each with the recessions of the series. The median post-tax income gives \NPostOne{} post-tax inequality recessions under the two-quarter rule and under the double-dip rule. Of these, \NPostNoPreOne{} overlap no recession of the median pre-tax income, and \NPostNoNberOne{} overlap no NBER recession. Of the \NIcdcOne{} inequality recessions, \NPreNoPostOne{} overlap no recession of the median post-tax income. In 2020Q2, the median post-tax income fell by \PostFallQTwo{} per cent in one quarter, so the two-quarter rule dates no post-tax inequality recession in 2020. The depth rule adds \NPostDepthExtra{} post-tax inequality recessions, \PostDepthExtra, for a total of \NPostDepth.
+
+\section{Remarks}\label{sec:remarks}
+The three rules are mechanical. The NBER committee weighs several measures of activity and the depth, the diffusion and the duration of a decline. A committee dating inequality recessions could weigh several points of the distribution and several income concepts in the same way.
+
+Figure~\ref{fig:timeline} shows the recessions of the median and of the 10th percentile of pre-tax income under the depth rule above the NBER recessions. Each of the \NNberSince{} NBER recessions since 1976 overlaps a recession of the median and a recession of the 10th percentile under the depth rule. The peak of the median comes before the NBER peak in \MedPeakBefore{} of the \NNberSince{} NBER recessions, by \MedLeadMin{} to \MedLeadMax{} quarters. The two peaks fall in the same quarter in 2001, and the peak of the median comes after the NBER peak in 2020. The peak of the 10th percentile (Appendix~\ref{app:p10}) comes before the NBER peak in \TenPeakBefore{} of the \NNberSince{} NBER recessions, by \TenLeadMin{} to \TenLeadMax{} quarters, and after the NBER peak in \TenPeakAfter, by at most \TenLagMax{} quarters. The NBER recessions of 1980 and of 1981 to 1982 overlap the same recession of the median and the same recession of the 10th percentile, so two of the four leads are measured from one peak. An inequality recession is not always followed by an NBER recession (Table~\ref{tab:icdc}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{fig_timeline}
+\caption{Recessions of the median and of the 10th percentile of real pre-tax income per adult under the depth rule, and NBER recessions. The NBER recessions are also shaded lightly over the whole height. 1976 to \Qlast.}\label{fig:timeline}
+\end{figure}
+
+A simple calculation uses the two chronologies only. The state of the median is 1 in a quarter of recession under the depth rule and 0 in any other quarter, and the NBER state is defined in the same way. The two states agree in \ConcZero{} per cent of the quarters, against \ConcIndependent{} per cent if the two chronologies were unrelated, and the correlation of the two states is \RhoZero. The correlation of the NBER state with the state of the median two quarters earlier is \RhoLeadTwo; with the state of the median two quarters later, the correlation is \RhoLagTwo{} (Appendix~\ref{app:timing}). Median income is therefore more often in recession before an NBER recession than after, while the reverse holds for the 10th percentile, though a sample of six NBER recessions is too small to support a statistical conclusion.
+
+The same rules can date inequality recessions in other countries with monthly or quarterly distributional accounts.
+
+\begin{thebibliography}{9}
+\bibitem[Blanchet et~al.(2026)]{BMSZ:2026} Blanchet, T., Mouillet, L., Saez, E., Zucman, G., 2026. Real-time inequality. Journal of Public Economics 260, 105701.
+\bibitem[Cowan(1978)]{Cowan:1978} Cowan, E., 1978. Recession by any other name is still bad times. The New York Times, 24 December 1978, p.~E4.
+\bibitem[Harding and Pagan(2002)]{HP:2002} Harding, D., Pagan, A., 2002. Dissecting the cycle: a methodological investigation. Journal of Monetary Economics 49, 365--381.
+\bibitem[Melbourne Institute(2026)]{MI:2026} Melbourne Institute of Applied Economic and Social Research, 2026. Melbourne Institute Nowcast of Australian GDP, June 2026. University of Melbourne, 25 June 2026.
+\bibitem[NBER(2026)]{NBER:2026} National Bureau of Economic Research, 2026. Business cycle dating. \url{https://www.nber.org/research/business-cycle-dating}, consulted on 9 December 2026.
+\bibitem[Piketty et~al.(2018)]{PSZ:2018} Piketty, T., Saez, E., Zucman, G., 2018. Distributional national accounts: Methods and estimates for the United States. Quarterly Journal of Economics 133, 553--609.
+\bibitem[Romer and Romer(2020)]{RR:2020} Romer, C.D., Romer, D.H., 2020. NBER recession dates: Strengths, weaknesses, and a modern upgrade. Working paper, University of California, Berkeley, August 2020.
+\bibitem[Shiskin(1974)]{Shiskin:1974} Shiskin, J., 1974. The changing business cycle. The New York Times, 1 December 1974, p.~222.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+
+\section{Data}\label{app:p10}
+\textit{Realtime Inequality.} Realtime Inequality estimates the distribution of national income in the United States month by month, so that the growth of income can be followed for each group of adults as the national accounts are released \citep{BMSZ:2026}. The starting point is the annual distributional national accounts of the United States \citep{PSZ:2018}: annual micro-files that allocate the national income of each year across all adults. An observation in a micro-file is a synthetic adult, a record obtained by statistically matching individual tax returns with the Current Population Survey and the Survey of Consumer Finances. Each synthetic adult is assigned a weight, the number of adults in the United States that the synthetic adult represents, and an amount of every component of national income, among them wage income, business, rental and capital income, taxes, social contributions and government transfers. A monthly micro-file is built from the annual micro-files of one or two adjacent years: employment, unemployment insurance benefits and wage income are updated with monthly and quarterly sources, and each component is rescaled so that the total of the component equals the national accounts total for the month \citep[Sections~3.3, 4.2 and~4.3]{BMSZ:2026}. The online database reports statistics computed from the monthly micro-files for groups of adults. The lowest group of the database is the bottom 50 per cent, so the database gives no percentile below the median.
+
+\textit{Income.} The unit is the adult aged 20 or more, and the income of a married couple is split equally between the spouses \citep[Sections~3.3 and~6]{BMSZ:2026}. Pre-tax income is factor income after the operation of the pension system, of disability insurance and of unemployment insurance. Post-tax income is pre-tax income minus all taxes and plus all government transfers and the government deficit, apart from the items of social insurance already in pre-tax income \citep[Section~3.1]{BMSZ:2026}. The series are seasonally adjusted, annualized and expressed in constant dollars with the national income price deflator \citep[Sections~3.2 and~3.3]{BMSZ:2026}. The database used here was downloaded from \url{realtimeinequality.org} on 8 December 2026 and runs from \RTIfirst{} to \RTIlast.
+
+\textit{The median.} Realtime Inequality publishes no median as such. For each group of adults, the database gives the income at the lower bound of the group. The group ``Middle 40\%'' spans the 50th to the 90th percentile, so the lower bound of the group is the median (the lowest income at or above the 50th percentile).
+
+\textit{Output.} Real GDP (FRED series GDPC1) and real GDP per capita (FRED series A939RX0Q048SBEA) are quarterly estimates of the Bureau of Economic Analysis, in chained 2017 dollars, from \GDPfirst{} to \GDPlast. Both were downloaded from FRED on 9 December 2026. GDP per capita divides by the whole population, and the income series divide by the number of adults. The chronology of NBER peaks and troughs is from the NBER \citep{NBER:2026}.
+
+\textit{The 10th percentile.} The 10th percentile is computed here from the monthly micro-files, in steps that follow the tabulation program of the replication package of Realtime Inequality.
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item The \NMicro{} monthly micro-files of the archive \code{microfiles.zip} of the website are read, from \MicroFirst{} to \MicroLast.
+\item Within each tax unit, income is split equally: each adult of the tax unit is assigned the mean income of the members of the tax unit.
+\item Adults are sorted by income, from the lowest to the highest. The rank of an adult is the weight of all adults with a lower income plus half of the weight of the adult, divided by the total weight.
+\item The 10th percentile of the month is the lowest income among the adults whose rank is 10 per cent or more. Steps 2 to 4 are done separately for pre-tax income and for post-tax income.
+\item The incomes of the micro-files are in current dollars at an annual rate. The 10th percentile is converted to constant dollars with the deflator of the database for the same month.
+\item The quarterly value is the mean of the three monthly values. Because the micro-files end in \MicroLast, the quarterly series end in \TenLast.
+\end{enumerate}
+The tabulation can be checked against the database at the median. The same steps, with a rank of 50 per cent in step 4, give a median of pre-tax income that is within \VintageEarlyMax{} per cent of the median of the database in every month until December 2019, and within \VintageLateMax{} per cent from 2020. The database is a later update of Realtime Inequality than the micro-files: the database runs to \RTIlast, and the micro-files to \MicroLast.
+
+\textit{Recessions of the 10th percentile.} Figure~\ref{fig:p10} shows the 10th percentile of pre-tax income in panel~(a) and of post-tax income in panel~(b), each with the recessions of the series. The 10th percentile of pre-tax income gives \NTenOne{} recessions under the two-quarter rule, \NTenDepth{} under the depth rule and \NTenDip{} under the double-dip rule. The depth rule adds the recession of \TenDepthExtra. The deepest are \TenDeepOne{} (a fall of \TenDeepOneFall{} per cent) and \TenDeepTwo{} (\TenDeepTwoFall{} per cent). Under the two-quarter rule, \NTenNoMedOne{} recessions of the 10th percentile overlap no inequality recession, and \NMedNoTenOne{} inequality recessions overlap no recession of the 10th percentile. Of the \NNberSince{} NBER recessions since 1976, \NTenOverlapNberOne{} overlap a recession of the 10th percentile under the two-quarter rule and under the double-dip rule. In 2020Q2, the 10th percentile of pre-tax income fell by \TenFallQTwo{} per cent in one quarter.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{fig_p10}
+\caption{The 10th percentile of real income per adult. Panel (a): pre-tax income. Panel (b): post-tax income. Each panel shows the recessions of the series under the three rules, in the bands of Figure~\ref{fig:dating}; the last recession of panel (b) is under way at the end of the data. 1976 to \TenLast.}\label{fig:p10}
+\end{figure}
+
+\clearpage
+\section{Timing of the two chronologies}\label{app:timing}
+Let $S_t$ equal 1 when quarter $t$ belongs to a recession of a series under the depth rule and 0 otherwise, and let $N_t$ be the same indicator for the NBER recessions, from \SpanFirst{} to \Qlast{} for the median and to \TenLast{} for the 10th percentile. For each $k$, Table~\ref{tab:timing} reports the share of quarters in which $S_{t-k}=N_t$ (the concordance), the correlation of $S_{t-k}$ and $N_t$, and the $t$ statistic of the slope in a regression of $N_t$ on a constant and $S_{t-k}$. The standard error allows for heteroskedasticity and for autocorrelation up to four quarters, with Bartlett weights. A positive $k$ compares the NBER state with the state of the series $k$ quarters earlier. If the two states were independent, the concordance at $k=0$ would be \ConcIndependent{} per cent for the median and \TenConcIndependent{} per cent for the 10th percentile.
+
+\begin{table}[htbp]
+\centering\small
+\caption{The NBER state and the state of the series $k$ quarters earlier, depth rule}\label{tab:timing}
+\begin{tabular}{rrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Median pre-tax income} & \multicolumn{3}{c}{10th percentile of pre-tax income}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$k$ & Concordance, per cent & Correlation & $t$ & Concordance, per cent & Correlation & $t$\\
+\midrule
+\tabinput{generated/tab_timing}
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the median, the correlation is highest at $k=0$; for the 10th percentile, the correlations at $k=0$ and at $k=-1$ are equal to two decimals. For the median, the correlation is higher at a positive $k$ than at the negative $k$ of the same size: the state of the median is more closely related to the later NBER state than to the earlier NBER state. For the 10th percentile, the order is reversed. The \NQNber{} quarters of NBER recession belong to \NNberSince{} recessions, so the $t$ statistics come from few separate episodes and are reported as a description of the two chronologies.
+
+\end{document}

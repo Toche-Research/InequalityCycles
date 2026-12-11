@@ -1,0 +1,86 @@
+pretax_median, definition 1: 10 recessions; deepest: 1979Q1-1982Q4 (-8.99 per cent); 2006Q1-2009Q1 (-7.57 per cent); 1990Q2-1991Q3 (-2.76 per cent)
+pretax_median, definition 2: 11 recessions; deepest: 1979Q1-1982Q4 (-8.99 per cent); 2020Q1-2020Q2 (-8.23 per cent); 2006Q1-2009Q1 (-7.57 per cent)
+pretax_median, definition 3: 10 recessions; deepest: 1979Q1-1982Q4 (-8.99 per cent); 2006Q1-2009Q1 (-7.57 per cent); 1990Q2-1991Q3 (-2.76 per cent)
+posttax_median, definition 1: 11 recessions; deepest: 1979Q1-1982Q4 (-9.37 per cent); 2007Q1-2009Q1 (-7.52 per cent); 2022Q1-2023Q1 (-3.71 per cent)
+posttax_median, definition 2: 13 recessions; deepest: 1979Q1-1982Q4 (-9.37 per cent); 2007Q1-2009Q1 (-7.52 per cent); 2020Q1-2020Q2 (-5.42 per cent)
+posttax_median, definition 3: 11 recessions; deepest: 1979Q1-1982Q4 (-9.37 per cent); 2007Q1-2009Q1 (-7.52 per cent); 2022Q1-2023Q1 (-3.71 per cent)
+disposable_median, definition 1: 17 recessions; deepest: 2020Q2-2023Q2 (-13.37 per cent); 2012Q1-2013Q4 (-4.59 per cent); 1978Q3-1980Q2 (-3.67 per cent)
+disposable_median, definition 2: 17 recessions; deepest: 2020Q2-2023Q2 (-13.37 per cent); 2012Q1-2013Q4 (-4.59 per cent); 1978Q3-1980Q2 (-3.67 per cent)
+disposable_median, definition 3: 18 recessions; deepest: 2021Q1-2023Q2 (-22.00 per cent); 2020Q2-2020Q4 (-12.37 per cent); 2012Q1-2013Q4 (-4.59 per cent)
+pretax_bottom50, definition 1: 10 recessions; deepest: 1979Q3-1983Q1 (-14.05 per cent); 1990Q1-1992Q4 (-8.67 per cent); 2007Q1-2009Q1 (-8.65 per cent)
+pretax_bottom50, definition 2: 11 recessions; deepest: 1979Q3-1983Q1 (-14.05 per cent); 2020Q1-2020Q2 (-11.06 per cent); 1990Q1-1992Q4 (-8.67 per cent)
+pretax_bottom50, definition 3: 12 recessions; deepest: 1979Q3-1983Q1 (-14.05 per cent); 1990Q1-1992Q4 (-8.67 per cent); 2007Q1-2009Q1 (-8.65 per cent)
+disposable_bottom50, definition 1: 14 recessions; deepest: 1978Q3-1983Q1 (-11.33 per cent); 2003Q3-2006Q3 (-7.86 per cent); 2011Q2-2013Q4 (-5.00 per cent)
+disposable_bottom50, definition 2: 14 recessions; deepest: 1978Q3-1983Q1 (-11.33 per cent); 2003Q3-2006Q3 (-7.86 per cent); 2011Q2-2013Q4 (-5.00 per cent)
+disposable_bottom50, definition 3: 18 recessions; deepest: 2021Q1-2022Q2 (-25.32 per cent); 2020Q2-2020Q4 (-16.94 per cent); 1978Q3-1983Q1 (-11.33 per cent)
+factor_bottom50, definition 1: 11 recessions; deepest: 2019Q4-2020Q2 (-22.17 per cent); 1979Q1-1983Q1 (-20.32 per cent); 2006Q2-2010Q1 (-15.65 per cent)
+factor_bottom50, definition 2: 11 recessions; deepest: 2019Q4-2020Q2 (-22.17 per cent); 1979Q1-1983Q1 (-20.32 per cent); 2006Q2-2010Q1 (-15.65 per cent)
+factor_bottom50, definition 3: 12 recessions; deepest: 2019Q4-2020Q2 (-22.17 per cent); 1979Q1-1983Q1 (-20.32 per cent); 2006Q2-2010Q1 (-15.65 per cent)
+posttax_bottom50, definition 1: 10 recessions; deepest: 1980Q4-1983Q1 (-10.05 per cent); 2007Q1-2009Q1 (-7.92 per cent); 1990Q1-1991Q3 (-3.56 per cent)
+posttax_bottom50, definition 2: 12 recessions; deepest: 1980Q4-1983Q1 (-10.05 per cent); 2007Q1-2009Q1 (-7.92 per cent); 2021Q1-2021Q2 (-6.60 per cent)
+posttax_bottom50, definition 3: 10 recessions; deepest: 1980Q4-1983Q1 (-10.05 per cent); 2007Q1-2009Q1 (-7.92 per cent); 1990Q1-1991Q3 (-3.56 per cent)
+pretax_p10, definition 1: 9 recessions; deepest: 1979Q3-1983Q4 (-30.61 per cent); 1990Q1-1992Q4 (-21.24 per cent); 2008Q2-2011Q4 (-18.98 per cent)
+pretax_p10, definition 2: 10 recessions; deepest: 1979Q3-1983Q4 (-30.61 per cent); 1990Q1-1992Q4 (-21.24 per cent); 2020Q1-2020Q2 (-20.59 per cent)
+pretax_p10, definition 3: 12 recessions; deepest: 1979Q3-1983Q4 (-30.61 per cent); 1990Q1-1992Q4 (-21.24 per cent); 2009Q4-2011Q4 (-10.97 per cent)
+posttax_p10, definition 1: 12 recessions; deepest: 1980Q4-1983Q2 (-18.69 per cent); 2006Q1-2009Q1 (-12.96 per cent); 1990Q1-1992Q1 (-7.62 per cent)
+posttax_p10, definition 2: 14 recessions; deepest: 1980Q4-1983Q2 (-18.69 per cent); 2006Q1-2009Q1 (-12.96 per cent); 2021Q1-2021Q2 (-10.65 per cent)
+posttax_p10, definition 3: 12 recessions; deepest: 1980Q4-1983Q2 (-18.69 per cent); 2006Q1-2009Q1 (-12.96 per cent); 1990Q1-1992Q1 (-7.62 per cent)
+gdp, definition 1: 11 recessions; deepest: 2019Q4-2020Q2 (-9.09 per cent); 2008Q2-2009Q2 (-3.98 per cent); 1957Q3-1958Q1 (-3.60 per cent)
+gdp, definition 2: 11 recessions; deepest: 2019Q4-2020Q2 (-9.09 per cent); 2008Q2-2009Q2 (-3.98 per cent); 1957Q3-1958Q1 (-3.60 per cent)
+gdp, definition 3: 11 recessions; deepest: 2019Q4-2020Q2 (-9.09 per cent); 2008Q2-2009Q2 (-3.98 per cent); 1957Q3-1958Q1 (-3.60 per cent)
+gdp_per_capita, definition 1: 14 recessions; deepest: 2019Q4-2020Q2 (-9.24 per cent); 2008Q2-2009Q2 (-4.83 per cent); 1957Q3-1958Q1 (-4.40 per cent)
+gdp_per_capita, definition 2: 14 recessions; deepest: 2019Q4-2020Q2 (-9.24 per cent); 2008Q2-2009Q2 (-4.83 per cent); 1957Q3-1958Q1 (-4.40 per cent)
+gdp_per_capita, definition 3: 16 recessions; deepest: 2019Q4-2020Q2 (-9.24 per cent); 2008Q2-2009Q2 (-4.83 per cent); 1957Q3-1958Q1 (-4.40 per cent)
+NBER recessions overlapped by gdp_def1: 10 of 12; missed: 1960Q2-1961Q1, 2001Q1-2001Q4
+NBER recessions overlapped by gdp_def2: 10 of 12; missed: 1960Q2-1961Q1, 2001Q1-2001Q4
+NBER recessions overlapped by gdp_def3: 10 of 12; missed: 1960Q2-1961Q1, 2001Q1-2001Q4
+NBER recessions overlapped by gdp_per_capita_def1: 11 of 12; missed: 2001Q1-2001Q4
+NBER recessions overlapped by gdp_per_capita_def2: 11 of 12; missed: 2001Q1-2001Q4
+NBER recessions overlapped by gdp_per_capita_def3: 11 of 12; missed: 2001Q1-2001Q4
+NBER recessions overlapped by pretax_median_def1: 5 of 6; missed: 2019Q4-2020Q2
+NBER recessions overlapped by pretax_median_def2: 6 of 6; missed: none
+NBER recessions overlapped by pretax_median_def3: 5 of 6; missed: 2019Q4-2020Q2
+pretax_median, definition 1: recessions with no NBER recession: 6
+pretax_median, definition 2: recessions with no NBER recession: 6
+pretax_median, definition 3: recessions with no NBER recession: 6
+posttax_median, definition 1: recessions with no NBER recession: 7
+posttax_median, definition 2: recessions with no NBER recession: 8
+posttax_median, definition 3: recessions with no NBER recession: 7
+disposable_median, definition 1: recessions with no NBER recession: 12
+disposable_median, definition 2: recessions with no NBER recession: 12
+disposable_median, definition 3: recessions with no NBER recession: 13
+pretax_bottom50, definition 1: recessions with no NBER recession: 6
+pretax_bottom50, definition 2: recessions with no NBER recession: 6
+pretax_bottom50, definition 3: recessions with no NBER recession: 8
+disposable_bottom50, definition 1: recessions with no NBER recession: 10
+disposable_bottom50, definition 2: recessions with no NBER recession: 10
+disposable_bottom50, definition 3: recessions with no NBER recession: 14
+factor_bottom50, definition 1: recessions with no NBER recession: 6
+factor_bottom50, definition 2: recessions with no NBER recession: 6
+factor_bottom50, definition 3: recessions with no NBER recession: 7
+posttax_bottom50, definition 1: recessions with no NBER recession: 6
+posttax_bottom50, definition 2: recessions with no NBER recession: 8
+posttax_bottom50, definition 3: recessions with no NBER recession: 6
+pretax_p10, definition 1: recessions with no NBER recession: 5
+pretax_p10, definition 2: recessions with no NBER recession: 5
+pretax_p10, definition 3: recessions with no NBER recession: 8
+posttax_p10, definition 1: recessions with no NBER recession: 8
+posttax_p10, definition 2: recessions with no NBER recession: 10
+posttax_p10, definition 3: recessions with no NBER recession: 8
+gdp, definition 1: recessions with no NBER recession: 1
+gdp, definition 2: recessions with no NBER recession: 1
+gdp, definition 3: recessions with no NBER recession: 1
+gdp_per_capita, definition 1: recessions with no NBER recession: 3
+gdp_per_capita, definition 2: recessions with no NBER recession: 3
+gdp_per_capita, definition 3: recessions with no NBER recession: 5
+pretax_median: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2020Q2 (-8.23 per cent)
+posttax_median: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2020Q2 (-5.42 per cent)
+disposable_median: single quarters of decline larger than 5 per cent outside the recessions of definition 1: none
+pretax_bottom50: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2020Q2 (-11.06 per cent)
+disposable_bottom50: single quarters of decline larger than 5 per cent outside the recessions of definition 1: none
+factor_bottom50: single quarters of decline larger than 5 per cent outside the recessions of definition 1: none
+posttax_bottom50: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2021Q2 (-6.60 per cent)
+pretax_p10: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2020Q2 (-20.59 per cent)
+posttax_p10: single quarters of decline larger than 5 per cent outside the recessions of definition 1: 2021Q2 (-10.65 per cent)
+gdp: single quarters of decline larger than 5 per cent outside the recessions of definition 1: none
+gdp_per_capita: single quarters of decline larger than 5 per cent outside the recessions of definition 1: none
