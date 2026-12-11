@@ -1,6 +1,6 @@
 # Party control of the US federal government, 1945 to 2027
 
-Built by Claude on 9 December 2026 from the following pages, read that day.
+Compiled on 9 December 2026 from the following pages, read that day.
 
 `presidents.csv`: each President from Harry S. Truman, with his party (D or R) and his dates in office.
 - Dates in office: National Archives, "US Presidents in the Census Records",

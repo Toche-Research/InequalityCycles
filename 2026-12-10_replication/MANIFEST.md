@@ -5,13 +5,13 @@ Package assembled by `make_replication.py` for 2026-12-10.
 | file | bytes | sha256 |
 |---|---:|---|
 | `LICENSE` | 1500 | `67b37dab39715b23bff514d1018c447c12b2c3feedfb713c653fdc2619ba478e` |
-| `README.md` | 3418 | `b4fe8076a331e26091a267d276b1b3e70b22bc80822f5c3a9db071636a544b07` |
+| `README.md` | 3418 | `3614b14883a38073f53f21a0bd835edb8a7d413862993dd0d49f06db575676d1` |
 | `code/bottom_decile.py` | 3398 | `48536c9e5b213c3862dec08657e3b8ae3eb8c57adc8e527d2cc5a89f607eb8f5` |
 | `code/data/fred/A939RX0Q048SBEA.csv` | 5456 | `391058f6594728beeb4464eac06172cfadfaaede9447587fc4965e9fe02779be` |
 | `code/data/fred/GDPC1.csv` | 6548 | `594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa` |
 | `code/data/nber/README.md` | 579 | `cc0af480ce8773cb0436e76df1560f776bfb0f0e61e2b520c678fa7ec76a5617` |
 | `code/data/nber/nber_cycles_1945_2020.csv` | 442 | `6c282a63bf1bf139f1f820141955017043868aedc4eb1cf6bb5fad257397a7d3` |
-| `code/data/politics/README.md` | 2187 | `7f80d17cab84f7edac05c9080169e323610ffd3cb5b2849356d5bdc9ec0f02e4` |
+| `code/data/politics/README.md` | 2180 | `52fb7d46b509c85c9dc79e62c38357137eb3accd495c101d53bc43c855926895` |
 | `code/data/politics/congress_control.csv` | 4308 | `baa8c825bd90cb65ba7a35c2dee3356924a9c8c73da920904616d039f8c37202` |
 | `code/data/politics/presidents.csv` | 598 | `8b160695818be64e3aeb0009cb52b97045c8dfe5aa59d68fa09750246e5d981e` |
 | `code/data/realtimeinequality/README.md` | 343 | `78ee77ebdd62bf4099225bc3647ba9f77719d282b101a76bfebb7380c26ae3ea` |

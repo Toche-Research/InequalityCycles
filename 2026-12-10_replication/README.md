@@ -1,9 +1,6 @@
 # Inequality Cycles
 
-Code and source files of the note "Inequality Cycles" by Patrick Toche (draft of 10 December 2026). The note dates
-recessions of the median real income per adult in the United States, quarterly from 1976Q2 to 2026Q3, under three
-fixed rules (the two-quarter rule, the depth rule and the double-dip rule), and compares them with the recessions
-dated by the NBER Business Cycle Dating Committee.
+Code and source files of the note "Inequality Cycles" by Patrick Toche (draft of 10 December 2026). The note dates recessions of the median real income per adult in the United States, quarterly from 1976Q2 to 2026Q3, under three fixed rules (the two-quarter rule, the depth rule and the double-dip rule), and compares them with the recessions dated by the NBER Business Cycle Dating Committee.
 
 ## Contents
 
@@ -32,8 +29,7 @@ dated by the NBER Business Cycle Dating Committee.
 
 ## Running the code
 
-Python 3.10 or later with pandas, numpy, matplotlib and openpyxl; the figures are typeset by LaTeX (pdflatex).
-From `code/`, in this order:
+Python 3.10 or later with pandas, numpy, matplotlib and openpyxl; the figures are typeset by LaTeX (pdflatex). From `code/`, in this order:
 
     python -I bottom_decile.py 0 606   # optional: needs the micro-files; months already tabulated are skipped
     python -I icdc_dating.py
@@ -41,9 +37,7 @@ From `code/`, in this order:
     python -I ic_figures.py
     python -I ic_note_tables.py
 
-`ic_figures.py` writes the figures to `code/output/figures/`; the three figures of the note (`fig_dating.pdf`,
-`fig_timeline.pdf`, `fig_p10.pdf`) are then copied to `note/tex/figures/`. The note is compiled with pdflatex from
-`note/tex/`.
+`ic_figures.py` writes the figures to `code/output/figures/`; the three figures of the note (`fig_dating.pdf`, `fig_timeline.pdf`, `fig_p10.pdf`) are then copied to `note/tex/figures/`. The note is compiled with pdflatex from `note/tex/`.
 
 ## Licence
 
