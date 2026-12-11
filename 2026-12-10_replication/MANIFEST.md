@@ -9,13 +9,13 @@ Package assembled by `make_replication.py` for 2026-12-10.
 | `code/bottom_decile.py` | 3398 | `48536c9e5b213c3862dec08657e3b8ae3eb8c57adc8e527d2cc5a89f607eb8f5` |
 | `code/data/fred/A939RX0Q048SBEA.csv` | 5456 | `391058f6594728beeb4464eac06172cfadfaaede9447587fc4965e9fe02779be` |
 | `code/data/fred/GDPC1.csv` | 6548 | `594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa` |
-| `code/data/nber/README.md` | 579 | `cc0af480ce8773cb0436e76df1560f776bfb0f0e61e2b520c678fa7ec76a5617` |
+| `code/data/nber/README.md` | 479 | `eab98c0e4ae3d74f3d877cd7222e3a057ec08ea462ca0fbd997bc9ccd8cb45c7` |
 | `code/data/nber/nber_cycles_1945_2020.csv` | 442 | `6c282a63bf1bf139f1f820141955017043868aedc4eb1cf6bb5fad257397a7d3` |
-| `code/data/politics/README.md` | 2180 | `52fb7d46b509c85c9dc79e62c38357137eb3accd495c101d53bc43c855926895` |
+| `code/data/politics/README.md` | 1967 | `db7c1b374d1f6a050f9ab3045d1ea00134537e4b9fb697ecb3c9ceaba77209e7` |
 | `code/data/politics/congress_control.csv` | 4308 | `baa8c825bd90cb65ba7a35c2dee3356924a9c8c73da920904616d039f8c37202` |
 | `code/data/politics/presidents.csv` | 598 | `8b160695818be64e3aeb0009cb52b97045c8dfe5aa59d68fa09750246e5d981e` |
-| `code/data/realtimeinequality/README.md` | 343 | `78ee77ebdd62bf4099225bc3647ba9f77719d282b101a76bfebb7380c26ae3ea` |
-| `code/figstyle.py` | 10924 | `6e35fc9cb77f348e2a250f6e4b6e83278046201cd2f73f8b07f0d7eaae437836` |
+| `code/data/realtimeinequality/README.md` | 343 | `77691642c1668bdf0c07e759102f56098ffbcc58f3255c686b25592ed8c88271` |
+| `code/figstyle.py` | 9429 | `4be9d827c13c4b1c49d41c1da17aebdcf3c58269d7f07871802f2135eeddd40e` |
 | `code/ic_figures.py` | 15365 | `6d10b6c401d679c1a1ebc419ea75895d92d4bc3545369c6ff7cca49257a2e99a` |
 | `code/ic_note_tables.py` | 19018 | `6c2c24489e8af0c669c5e09aadebf5ea0eea48cfd1e39c80d144035f7133a106` |
 | `code/icdc_dating.py` | 12942 | `d4a92b8aae68504bbb155c3182f97d92b93d9b629b7743b0c529020f7aaca95a` |

@@ -1,17 +1,10 @@
-"""Common matplotlib style for the figures of the DynamicPlans papers.
-
-This file is a COPY of Styles/figstyle.py, installed into each paper so that its code directory
-is self-contained and can be published on its own. Edit the master and run Styles/sync_styles.sh
-to install it again, or edit this copy and accept that the paper has deliberately diverged;
-sync_styles.sh reports which papers have.
+"""Common matplotlib style for the figures.
 
 Colour. All text is black and grey is for furniture only, so that nothing a reader must read is
 set in grey. INK carries text and data, INK2 the axis frame, reference lines and streamlines, and
 GRID the grid. BLUE, ORANGE and AQUA are the three categorical slots, and a colour means the same
-thing in every figure of a paper.
-
-A paper that needs a colour outside this set defines it in its own copy, beside this palette, with
-a comment saying what it is for.
+thing in every figure. Colours outside this set are defined at the end of the file, each with a
+comment saying what it is for.
 """
 import os
 import sys
@@ -20,9 +13,7 @@ import matplotlib
 
 # The backend must be chosen before pyplot is imported, so this module has to be imported before
 # it. Importing it afterwards would leave the figure on whatever backend pyplot already chose and
-# the paper would get a figure that looks subtly wrong rather than an error. That is exactly how
-# thirty-five scripts in this project came to set their own backend and bypass this file for
-# months, so the condition is checked rather than trusted.
+# give a figure that looks subtly wrong rather than an error, so the condition is checked.
 if 'matplotlib.pyplot' in sys.modules:
     raise RuntimeError(
         'import this style module before matplotlib.pyplot: the pgf backend must be selected '
@@ -34,14 +25,14 @@ import matplotlib.pyplot as plt
 # matplotlib's own mathtext. Mathtext is a reimplementation of TeX's maths layout and only
 # approximates it: superscripts come out at the wrong optical size and the space around relations
 # and around Greek letters is not TeX's. Worse, `font.family='serif'` does not mean the document's
-# serif, it means matplotlib's fallback, DejaVu Serif, so every figure in this project used to set
-# its prose in one typeface and its mathematics in another, and neither matched the paper. Handing
+# serif, it means matplotlib's fallback, DejaVu Serif, so a figure would set its prose in one
+# typeface and its mathematics in another, and neither would match the document. Handing
 # the labels to LaTeX removes all three problems at once and makes the figures inherit whatever
 # the document sets, so a later change of font needs no change here.
 #
-# pdflatex rather than lualatex: the papers load no font package, so both engines give Computer
+# pdflatex rather than lualatex: the document loads no font package, so both engines give Computer
 # Modern and the result is identical, while pdflatex needs no luaotfload and therefore runs on any
-# machine a replicator might use. Change this one line if the papers ever move to a Unicode font.
+# machine a replicator might use. Change this one line if the document moves to a Unicode font.
 TEXSYSTEM = 'pdflatex'
 
 # The size scale. One number sets everything, and the ratios between the sizes are fixed here rather
@@ -52,8 +43,7 @@ TEXSYSTEM = 'pdflatex'
 # A script must not write a bare number for a size. matplotlib applies `axes.titlesize` only when
 # `set_title` is called WITHOUT `fontsize=`, and it has no rcParam at all for `annotate`, whose text
 # falls back to `font.size`. A literal in either place is invisible to this file, and changing BASE
-# then appears to do nothing: that is exactly how the panel titles came to be pinned at 8 while the
-# axis labels moved to 10, which is the wrong way round.
+# then appears to do nothing.
 BASE = 10          # an axis label
 TITLE = BASE + 1   # a panel title: (a), (b), ... deliberately the largest text in the figure
 TICK = BASE - 1    # tick labels, and the legend
@@ -63,8 +53,6 @@ ANNOT = BASE - 2   # annotations and other text placed inside the axes
 INK, INK2, GRID = '#000000', '#52514e', '#d9d8d4'
 BLUE, ORANGE, AQUA = '#2a78d6', '#eb6834', '#1baf7a'
 
-# Promoted here because three papers had declared them identically in their own copies, with the same
-# comment, which is the test for whether something belongs in the master.
 DARKORANGE = '#b35900'   # a line and its label where ORANGE would not be legible on white
 BENCH = INK2             # a benchmark line, drawn dashed: the same grey as the frame
 # Dash patterns, in units of the line width. Two dashed styles in one figure must differ at a glance, so the short
@@ -111,8 +99,7 @@ def setup(**overrides):
     marks, so they are set to INK rather than to a grey: a grey there is the usual cause of axis
     numbers that look washed out. `axes.titlecolor` is set for the same reason.
 
-    Keyword arguments are passed through to rcParams, for a paper that needs one setting changed
-    without diverging from the rest of this file.
+    Keyword arguments are passed through to rcParams, to change one setting for one script.
     """
     plt.rcParams.update({
         'font.family': 'serif', 'font.size': BASE, 'axes.labelsize': BASE, 'axes.titlesize': TITLE,
@@ -121,22 +108,20 @@ def setup(**overrides):
         'axes.titlecolor': INK, 'text.color': INK,
         'axes.spines.top': False, 'axes.spines.right': False,
         # How a grid looks, not whether there is one: `axes.grid` is deliberately absent.
-        # Whether a figure carries a grid is the figure's decision, made with ax.grid(),
-        # as twelve scripts in this project already do; the master only fixes its colour
-        # and weight so that every grid that does appear looks the same. The same rule
-        # separates legend.frameon and legend.fontsize, which are here, from the call to
-        # ax.legend(), which is not: the master says how a thing looks when it appears,
-        # never whether it appears. Axis limits and labels are figure-specific for the
-        # same reason. The top and right spines are the exception that proves the rule:
-        # they are off in every figure in the project and never vary, so they are a house
-        # style rather than a per-figure choice.
+        # Whether a figure carries a grid is the figure's decision, made with ax.grid();
+        # this file only fixes its colour and weight so that every grid that does appear
+        # looks the same. The same rule separates legend.frameon and legend.fontsize, which
+        # are here, from the call to ax.legend(), which is not: this file says how a thing
+        # looks when it appears, never whether it appears. Axis limits and labels are
+        # figure-specific for the same reason. The top and right spines are the exception:
+        # they are off in every figure.
         'grid.color': GRID, 'grid.linewidth': 0.5,
         'lines.linewidth': 1.6, 'legend.frameon': False, 'savefig.bbox': 'tight',
         # A legend sample long enough to show two full periods of the longest pattern above (the default, 2,
         # cut long dashes to a stub that looked like a short dash or a dot).
         'legend.handlelength': 5.0,
         'figure.dpi': 150,
-        # LaTeX owns the fonts: rcfonts off, and the preamble mirrors what the papers load.
+        # LaTeX owns the fonts: rcfonts off, and the preamble mirrors what the document loads.
         'pgf.texsystem': TEXSYSTEM, 'pgf.rcfonts': False,
         'pgf.preamble': '\n'.join([r'\usepackage{amsmath}', r'\usepackage{amssymb}'])})
     if overrides:
@@ -152,9 +137,7 @@ def save(fig, name, outdir, png=False):
     `bbox_inches="tight"` is passed at the call site as well as through rcParams, because without
     it a long axis label or a two-line title is silently clipped at the figure boundary.
 
-    The paper uses the PDF. A PNG is written only when asked for, because PNG files are drafts and
-    are not published: they have carried generator provenance metadata in their headers, which PDFs
-    have not.
+    The document uses the PDF. A PNG is written only when asked for, as a draft.
     """
     os.makedirs(outdir, exist_ok=True)
     fig.savefig(os.path.join(outdir, name + '.pdf'), bbox_inches='tight')
@@ -163,14 +146,11 @@ def save(fig, name, outdir, png=False):
     plt.close(fig)
 
 # ---------------------------------------------------------------------------
-# Additions specific to this paper. Everything above this line is the master,
-# Styles/figstyle.py, and sync_styles.sh compares only that part.
+# Colours added to the palette above.
 # ---------------------------------------------------------------------------
 
-# The two parties in the figures with party bars are shown in red and blue. Democrats take the house BLUE; the master has no red, so the Republican red is defined here.
+# The two parties in the figures with party bars are shown in red and blue. Democrats take BLUE; the palette has no red, so the Republican red is defined here.
 DEM = BLUE
 REP = '#c8102e'
-# The recessions of real GDP per capita, dated by the in-house rule, need a fourth shade besides the NBER grey, AQUA
-# (recessions of total real GDP, in-house rule) and ORANGE (inequality recessions); the master has none, so a muted
-# purple is defined here.
+# The recessions dated by the rules of the note are shaded in a muted purple, which the palette does not have.
 PERCAP = '#7b5ea7'
